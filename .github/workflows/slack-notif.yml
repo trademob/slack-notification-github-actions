@@ -26,7 +26,7 @@ on:
 jobs:
   slack_notification:
     name: slack notification
-    runs-on: self-hosted
+    runs-on: gha-rtg-trademob-runners
     steps:
       - name: Post to Slack channel
         id: slack
